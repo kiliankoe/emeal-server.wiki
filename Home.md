@@ -1,2 +1,2 @@
-[List of known additives]()
-[List of known allergens]()
+* [Known additives]()
+* [Known allergens]()
